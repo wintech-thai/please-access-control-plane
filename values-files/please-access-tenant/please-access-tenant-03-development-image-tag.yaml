@@ -2,4 +2,4 @@
 tenant:
   pods:
     image:
-      tag: "develop-72025e1"
+      tag: "main-29cb5c4"
