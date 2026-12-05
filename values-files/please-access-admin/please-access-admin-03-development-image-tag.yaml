@@ -2,4 +2,4 @@
 admin:
   pods:
     image:
-      tag: "main-29cb5c4"
+      tag: "develop-9831a99"
