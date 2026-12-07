@@ -2,4 +2,4 @@
 onix-api:
   pods:
     image:
-      tag: "main-37aabda"
+      tag: "main-4bd2290"
