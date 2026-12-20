@@ -2,4 +2,4 @@
 admin:
   pods:
     image:
-      tag: "develop-5bc996d"
+      tag: "develop-55d7af5"
