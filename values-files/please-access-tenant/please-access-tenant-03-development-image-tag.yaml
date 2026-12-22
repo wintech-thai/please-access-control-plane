@@ -2,4 +2,4 @@
 tenant:
   pods:
     image:
-      tag: "main-f954de8"
+      tag: "develop-daf3780"
